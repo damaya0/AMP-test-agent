@@ -20,7 +20,6 @@ client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
 # In-memory conversation history, keyed by session_id.
 sessions: dict[str, list[dict[str, Any]]] = {}
 
-
 class ChatRequest(BaseModel):
     message: str
     session_id: str
